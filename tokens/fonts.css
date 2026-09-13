@@ -1,0 +1,12 @@
+/* Nunito Sans — the single brand typeface (CI: "Schriftfamilie: Nunito Sans").
+   The CI document links the Google Fonts specimen, so Google's CDN is the canonical
+   source; no font binaries were supplied with the brand material.
+   Faces used: Regular 400 (body), SemiBold 600 (headings), Bold 700 (rare emphasis). */
+@import url("https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,400;0,6..12,600;0,6..12,700;1,6..12,400;1,6..12,600&display=swap");
+
+/* Local fallback declarations: if the ttf/woff2 files are ever added to assets/fonts/,
+   drop the @import above and uncomment these.
+@font-face{font-family:"Nunito Sans";font-style:normal;font-weight:400;font-display:swap;src:url("../assets/fonts/NunitoSans-Regular.woff2") format("woff2")}
+@font-face{font-family:"Nunito Sans";font-style:normal;font-weight:600;font-display:swap;src:url("../assets/fonts/NunitoSans-SemiBold.woff2") format("woff2")}
+@font-face{font-family:"Nunito Sans";font-style:normal;font-weight:700;font-display:swap;src:url("../assets/fonts/NunitoSans-Bold.woff2") format("woff2")}
+*/

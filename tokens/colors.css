@@ -1,0 +1,114 @@
+/* ── Brand palette (verbatim from Corporate Identity.pdf) ───────────────── */
+:root{
+  --brown:#875114;          /* CI Brown — RGB 135,81,20 */
+  --gunmetal:#2a2f36;       /* CI Gunmetal — RGB 42,47,54 — body text colour */
+  --cultured:#efefef;       /* CI Cultured — RGB 239,239,239 */
+  --oxford-blue:#16243d;    /* CI Oxford Blue — RGB 22,36,61 */
+  --tan:#e0c4a3;            /* CI Tan — RGB 224,196,163 */
+  --russian-green:#6a8d73;  /* CI Russian Green — RGB 106,141,115 */
+  --white:#ffffff;
+
+  /* ── Ramps derived from the six CI colours (same hue, adjusted lightness) ── */
+  --brown-50:#faf5ef;
+  --brown-100:#f2e7d9;
+  --brown-200:var(--tan);
+  --brown-400:#b07a3c;
+  --brown-600:var(--brown);
+  --brown-700:#6e4210;
+  --brown-800:#56340c;
+
+  --navy-50:#eef1f5;
+  --navy-100:#dde3ec;
+  --navy-300:#8e9cb3;
+  --navy-600:#28405f;
+  --navy-700:var(--oxford-blue);
+  --navy-900:#0d1727;
+
+  --ink-900:#1c2025;
+  --ink-800:var(--gunmetal);
+  --ink-700:#3b424b;
+  --ink-600:#5d656f;
+  --ink-500:#79818c;
+  --ink-400:#9aa1aa;
+
+  --neutral-50:#f7f7f7;
+  --neutral-100:var(--cultured);
+  --neutral-200:#e2e2e2;
+  --neutral-300:#cfd0d2;
+  --neutral-400:#b4b6b9;
+
+  --green-100:#e7eee9;
+  --green-500:var(--russian-green);
+  --green-700:#4f6d57;
+
+  /* Derived, not in the CI sheet — muted brick red, kept in the same warm,
+     desaturated family as Brown so error states stay on-brand. See readme.md. */
+  --red-100:#f5e6e3;
+  --red-600:#9c4034;
+  --red-700:#7e3229;
+
+  /* ── Semantic aliases — always prefer these in components ───────────────── */
+  --text-body:var(--gunmetal);
+  --text-heading:var(--oxford-blue);
+  --text-muted:var(--ink-600);
+  --text-subtle:var(--ink-500);
+  --text-inverse:var(--white);
+  --text-inverse-muted:#b9c0c8;
+  --text-accent:var(--brown-700);
+  --text-link:var(--brown-700);
+  --text-link-hover:var(--brown-800);
+
+  --surface-page:var(--white);
+  --surface-muted:var(--neutral-100);
+  --surface-card:var(--white);
+  --surface-raised:var(--neutral-50);
+  --surface-dark:var(--gunmetal);
+  --surface-dark-deep:var(--oxford-blue);
+  --surface-accent-soft:var(--brown-100);
+  --surface-tan:var(--tan);
+
+  --border-subtle:var(--neutral-200);
+  --border-default:var(--neutral-300);
+  --border-strong:var(--ink-800);
+  --border-accent:var(--brown-600);
+  --border-inverse:rgba(255,255,255,.26);
+
+  --accent:var(--brown-600);
+  --accent-hover:var(--brown-700);
+  --accent-press:var(--brown-800);
+  --accent-soft:var(--brown-100);
+  --accent-on:var(--white);
+
+  --focus-ring:var(--brown-600);
+  --focus-ring-inverse:var(--tan);
+
+  --status-positive:var(--green-500);
+  --status-positive-soft:var(--green-100);
+  --status-attention:var(--brown-600);
+  --status-attention-soft:var(--brown-100);
+  --status-critical:var(--red-600);
+  --status-critical-soft:var(--red-100);
+  --status-neutral:var(--ink-600);
+  --status-neutral-soft:var(--neutral-100);
+}
+
+/* Dark surfaces: opt in by putting .on-dark on a container. */
+.on-dark{
+  --text-body:var(--white);
+  --text-heading:var(--white);
+  --text-muted:var(--text-inverse-muted);
+  --text-subtle:#98a1ab;
+  --text-link:var(--tan);
+  --text-link-hover:var(--white);
+  --surface-page:var(--gunmetal);
+  --surface-card:#333942;
+  --surface-muted:#20252b;
+  --border-subtle:rgba(255,255,255,.16);
+  --border-default:rgba(255,255,255,.26);
+  --border-strong:var(--white);
+  --accent:var(--tan);
+  --accent-hover:#ecd6bc;
+  --accent-press:#cfae8a;
+  --accent-on:var(--oxford-blue);
+  --focus-ring:var(--tan);
+}

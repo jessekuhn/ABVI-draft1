@@ -1,0 +1,17 @@
+:root{
+  /* The brand is flat and line-led: shadows are a whisper, never a lift. */
+  --shadow-none:none;
+  --shadow-hairline:0 0 0 1px var(--border-subtle);
+  --shadow-sm:0 1px 2px rgba(42,47,54,.06);
+  --shadow-card:0 1px 2px rgba(42,47,54,.05),0 10px 24px -16px rgba(42,47,54,.22);
+  --shadow-raised:0 2px 4px rgba(42,47,54,.06),0 18px 40px -20px rgba(42,47,54,.28);
+  --shadow-overlay:0 24px 64px -24px rgba(22,36,61,.42);
+  --shadow-inset:inset 0 1px 2px rgba(42,47,54,.08);
+  --focus-shadow:0 0 0 3px color-mix(in oklab,var(--focus-ring) 32%,transparent);
+
+  /* Protection gradient for text over photography */
+  --scrim-bottom:linear-gradient(to top,rgba(22,36,61,.82) 0%,rgba(22,36,61,.45) 45%,rgba(22,36,61,0) 100%); /* @kind color */
+  --scrim-flat:rgba(22,36,61,.58);
+  --glass:rgba(255,255,255,.72);
+  --glass-blur:blur(14px); /* @kind other */
+}
