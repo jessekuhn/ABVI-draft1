@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir /s /b)",
+      "PowerShell(cd c:\\\\ABV-Innsbruck\\\\Website\\\\newWebsite2026\\\\draft1\\\\website; Get-ChildItem -Recurse -File | Select-Object FullName, @{Name=\"SizeKB\";Expression={[math]::Round\\($_.Length/1KB, 2\\)}} | ConvertTo-Csv -NoTypeInformation | Out-String)",
+      "PowerShell(cd c:\\\\ABV-Innsbruck\\\\Website\\\\newWebsite2026\\\\draft1\\\\website; $allFiles = Get-ChildItem -Recurse -File; $totalSize = \\($allFiles | Measure-Object -Property Length -Sum\\).Sum; \"Total size: $\\([math]::Round\\($totalSize/1MB, 2\\)\\) MB \\($totalSize bytes\\)\")",
+      "PowerShell(cd c:\\\\ABV-Innsbruck\\\\Website\\\\newWebsite2026\\\\draft1\\\\website; Get-ChildItem -Recurse -File | Where-Object {$_.Extension -match '\\\\.\\(jpg|jpeg|png|gif|webp|svg\\)$'} | Select-Object FullName, @{Name=\"SizeKB\";Expression={[math]::Round\\($_.Length/1KB, 2\\)}} | ConvertTo-Csv -NoTypeInformation | Out-String)",
+      "PowerShell(cd c:\\\\ABV-Innsbruck\\\\Website\\\\newWebsite2026\\\\draft1\\\\website; Get-ChildItem -Recurse -File | Where-Object {$_.Extension -match '\\\\.\\(html|css|js\\)$'} | Select-Object FullName, @{Name=\"SizeKB\";Expression={[math]::Round\\($_.Length/1KB, 2\\)}} | ConvertTo-Csv -NoTypeInformation | Out-String)",
+      "Bash(Get-ChildItem -Path \"c:\\\\ABV-Innsbruck\\\\Website\\\\newWebsite2026\\\\draft1\\\\website\" -Recurse -Force)",
+      "Bash(Select-Object FullName, Length, PSIsContainer)",
+      "Bash(ConvertTo-Json -Depth 100)",
+      "PowerShell(Get-ChildItem -Path \"c:\\\\ABV-Innsbruck\\\\Website\\\\newWebsite2026\\\\draft1\\\\website\" -Recurse -Force | Select-Object FullName, @{N='SizeBytes';E={$_.Length}}, PSIsContainer | Sort-Object FullName | Format-Table -AutoSize)",
+      "PowerShell($total = \\(Get-ChildItem -Path \"c:\\\\ABV-Innsbruck\\\\Website\\\\newWebsite2026\\\\draft1\\\\website\" -Recurse -File | Measure-Object -Property Length -Sum\\).Sum; if \\($total -gt 1GB\\) { \"$\\([math]::Round\\($total / 1GB, 2\\)\\) GB\" } elseif \\($total -gt 1MB\\) { \"$\\([math]::Round\\($total / 1MB, 2\\)\\) MB\" } else { \"$\\([math]::Round\\($total / 1KB, 2\\)\\) KB\" })"
+    ]
+  }
+}
